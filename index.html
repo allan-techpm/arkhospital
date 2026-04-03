@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARK Hospital – Krishnagiri | Compassionate Tertiary Care Since 1984</title>
+<meta name="description" content="ARK Hospital Krishnagiri – 40 years of trusted multispeciality healthcare. Expert doctors, advanced diagnostics, 24/7 emergency services.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Google+Sans+Display:wght@400;500;700&display=swap" rel="stylesheet">
+<!-- Fallback: Product Sans / Google Sans via Nunito which is visually close, plus explicit Google Sans attempt -->
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+<style>
+/* ============================================================
+   ARK HOSPITAL — BRAND TOKENS
+   Logo colors: Teal #00a89d · Orange #f5a623 · Dark teal #006b66
+   One font family. One primary color. Clean and medical.
+============================================================ */
+:root, [data-theme="light"] {
+  /* Font — Google Sans / Nunito Sans as close fallback */
+  --font: 'Google Sans', 'Google Sans Display', 'Nunito Sans', 'Segoe UI', sans-serif;
+
+  /* Type scale */
+  --text-xs:   clamp(0.75rem,  0.7rem  + 0.2vw,  0.875rem);
+  --text-sm:   clamp(0.875rem, 0.82rem + 0.28vw, 1rem);
+  --text-base: clamp(1rem,     0.95rem + 0.2vw,  1.0625rem);
+  --text-lg:   clamp(1.125rem, 1rem    + 0.6vw,  1.375rem);
+  --text-xl:   clamp(1.375rem, 1.1rem  + 1.1vw,  2rem);
+  --text-2xl:  clamp(1.875rem, 1.2rem  + 2.2vw,  3rem);
+  --text-hero: clamp(2.25rem,  1rem    + 4vw,    4.5rem);
+
+  /* Spacing */
+  --s1:.25rem; --s2:.5rem; --s3:.75rem; --s4:1rem; --s5:1.25rem;
+  --s6:1.5rem; --s8:2rem; --s10:2.5rem; --s12:3rem; --s16:4rem;
+  --s20:5rem; --s24:6rem;
+
+  /* Brand Colors — from ARK logo */
+  --teal:        #00a89d;
+  --teal-dark:   #006b66;
+  --teal-hover:  #008f85;
+  --teal-light:  #e6f7f6;
+  --teal-border: #b3e8e5;
+  --orange:      #f5a623;
+  --orange-dark: #d4891a;
+  --orange-light:#fef6e7;
+
+  /* Surfaces */
+  --bg:        #f9fafa;
+  --surface:   #ffffff;
+  --surface-2: #f3f7f7;
+  --divider:   #e8eeee;
+  --border:    #dce6e6;
+
+  /* Text */
+  --text:       #1a2e2d;
+  --text-muted: #5a7070;
+  --text-faint: #96adad;
+  --text-inv:   #ffffff;
+
+  /* Status */
+  --emergency: #d93025;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0,100,95,0.07);
+  --shadow-md: 0 4px 16px rgba(0,100,95,0.09);
+  --shadow-lg: 0 12px 40px rgba(0,100,95,0.12);
+
+  /* Radius */
+  --r-sm:.375rem; --r-md:.5rem; --r-lg:.75rem; --r-xl:1rem; --r-2xl:1.5rem; --r-full:9999px;
+  --transition: 160ms cubic-bezier(0.16,1,0.3,1);
+
+  /* Widths */
+  --w-narrow:640px; --w-default:960px; --w-wide:1200px;
+}
+
+[data-theme="dark"] {
+  --bg:        #0d1a19;
+  --surface:   #132120;
+  --surface-2: #192e2c;
+  --divider:   #1f3533;
+  --border:    #274140;
+  --text:      #d8eceb;
+  --text-muted:#7aadab;
+  --text-faint:#3d6462;
+  --teal:        #2ec4ba;
+  --teal-dark:   #1a9990;
+  --teal-hover:  #3dd4c9;
+  --teal-light:  #0d2928;
+  --teal-border: #1a4340;
+  --orange:      #f5b83a;
+  --orange-light:#2a1e08;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.25);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.35);
+  --shadow-lg: 0 12px 40px rgba(0,0,0,0.45);
+}
+
+/* ======================== BASE ======================== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{min-height:100dvh;font-family:var(--font);font-size:var(--text-base);color:var(--text);background:var(--bg);line-height:1.6;transition:background var(--transition),color var(--transition)}
+img{display:block;max-width:100%;height:auto}
+ul{list-style:none}
+button{cursor:pointer;background:none;border:none;font:inherit;color:inherit}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.2;text-wrap:balance}
+p{text-wrap:pretty}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:var(--r-sm)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* ======================== SCROLL REVEAL ======================== */
+@supports(animation-timeline:scroll()){
+  .reveal{opacity:0;animation:rev linear both;animation-timeline:view();animation-range:entry 0% entry 75%}
+}
+@keyframes rev{to{opacity:1}}
+
+/* ======================== LAYOUT ======================== */
+.wrap{max-width:var(--w-wide);margin-inline:auto;padding-inline:var(--s6)}
+.wrap--mid{max-width:var(--w-default);margin-inline:auto;padding-inline:var(--s6)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+
+/* ======================== BUTTONS ======================== */
+.btn{display:inline-flex;align-items:center;gap:var(--s2);padding:var(--s2) var(--s5);border-radius:var(--r-full);font-size:var(--text-sm);font-weight:600;cursor:pointer;transition:background var(--transition),box-shadow var(--transition),transform var(--transition);white-space:nowrap;border:none;font-family:var(--font)}
+.btn:active{transform:scale(0.97)}
+.btn-primary{background:var(--teal);color:#fff}
+.btn-primary:hover{background:var(--teal-hover);box-shadow:0 4px 20px rgba(0,168,157,0.3)}
+.btn-secondary{background:transparent;color:var(--teal);border:1.5px solid var(--teal)}
+.btn-secondary:hover{background:var(--teal-light)}
+.btn-orange{background:var(--orange);color:#fff}
+.btn-orange:hover{background:var(--orange-dark);box-shadow:0 4px 20px rgba(245,166,35,0.35)}
+.btn-emergency{background:var(--emergency);color:#fff}
+.btn-emergency:hover{background:#b8271e;box-shadow:0 4px 20px rgba(217,48,37,0.3)}
+.btn-white{background:#fff;color:var(--teal-dark)}
+.btn-white:hover{background:var(--teal-light)}
+.btn-ghost{background:transparent;color:var(--text);border:1.5px solid var(--border)}
+.btn-ghost:hover{background:var(--surface-2);border-color:var(--teal)}
+
+/* ======================== HEADER ======================== */
+.site-header{position:sticky;top:0;z-index:100;background:var(--teal-dark);border-bottom:1px solid rgba(255,255,255,0.08);transition:box-shadow var(--transition)}
+.header-top{background:rgba(0,0,0,0.2);padding:var(--s2) var(--s6);display:flex;align-items:center;justify-content:space-between;gap:var(--s4)}
+.header-top-left,.header-top-right{display:flex;align-items:center;gap:var(--s6)}
+.htop-link{font-size:var(--text-xs);color:rgba(255,255,255,0.75);display:flex;align-items:center;gap:var(--s1);transition:color var(--transition)}
+.htop-link:hover{color:#fff}
+.header-main{display:flex;align-items:center;justify-content:space-between;padding:var(--s3) var(--s6);gap:var(--s6)}
+
+/* Logo */
+.logo{display:flex;align-items:center;gap:var(--s3);flex-shrink:0}
+.logo-svg{width:40px;height:40px;flex-shrink:0}
+.logo-text-wrap{display:flex;flex-direction:column;line-height:1}
+.logo-name{font-size:clamp(1.1rem,.9rem + .8vw,1.5rem);font-weight:700;color:#fff;letter-spacing:-.01em}
+.logo-sub{font-size:var(--text-xs);color:rgba(255,255,255,.6);letter-spacing:.06em;text-transform:uppercase;margin-top:2px}
+
+/* Nav */
+.main-nav{display:flex;align-items:center;gap:var(--s1)}
+.nav-link{font-size:var(--text-sm);font-weight:500;color:rgba(255,255,255,.82);padding:var(--s2) var(--s3);border-radius:var(--r-md);transition:color var(--transition),background var(--transition)}
+.nav-link:hover,.nav-link.active{color:#fff;background:rgba(255,255,255,.1)}
+
+/* Header CTAs */
+.header-ctas{display:flex;align-items:center;gap:var(--s3);flex-shrink:0}
+.theme-btn{color:rgba(255,255,255,.7);padding:var(--s2);border-radius:var(--r-md);transition:background var(--transition),color var(--transition)}
+.theme-btn:hover{background:rgba(255,255,255,.12);color:#fff}
+.hamburger{display:none;color:#fff;padding:var(--s2);border-radius:var(--r-md);transition:background var(--transition)}
+.hamburger:hover{background:rgba(255,255,255,.12)}
+
+/* Mobile nav */
+.mobile-nav{display:none;flex-direction:column;background:var(--teal-dark);padding:var(--s4) var(--s6) var(--s6);border-top:1px solid rgba(255,255,255,.1)}
+.mobile-nav.open{display:flex}
+.mobile-nav .nav-link{padding:var(--s3) var(--s4)}
+.mob-ctas{display:flex;flex-direction:column;gap:var(--s3);margin-top:var(--s5);padding-top:var(--s5);border-top:1px solid rgba(255,255,255,.1)}
+.mob-ctas .btn{justify-content:center}
+
+/* ======================== HERO ======================== */
+.hero{position:relative;overflow:hidden;min-height:88vh;display:flex;align-items:center;background:linear-gradient(150deg,#005550 0%,#006b66 40%,#008f85 100%)}
+.hero-bg-img{position:absolute;inset:0;z-index:0;background:url('https://images.unsplash.com/photo-1631217872822-8437f77573ae?w=1600&q=75') center/cover no-repeat;opacity:.12}
+.hero-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(150deg,rgba(0,50,48,.95) 0%,rgba(0,107,102,.88) 50%,rgba(0,143,133,.78) 100%)}
+.hero-content{position:relative;z-index:2;width:100%;max-width:var(--w-wide);margin-inline:auto;padding:var(--s20) var(--s6);display:grid;grid-template-columns:1fr 1fr;gap:var(--s16);align-items:center}
+
+/* Hero text */
+.hero-badge{display:inline-flex;align-items:center;gap:var(--s2);background:rgba(245,166,35,.15);border:1px solid rgba(245,166,35,.35);color:#f5c96a;padding:var(--s2) var(--s4);border-radius:var(--r-full);font-size:var(--text-xs);font-weight:600;letter-spacing:.07em;text-transform:uppercase;margin-bottom:var(--s5)}
+.hero-dot{width:6px;height:6px;border-radius:50%;background:#f5c96a;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+.hero-title{font-size:var(--text-hero);font-weight:700;color:#fff;line-height:1.08;margin-bottom:var(--s5);letter-spacing:-.02em}
+.hero-title span{color:var(--orange)}
+.hero-desc{font-size:var(--text-base);color:rgba(255,255,255,.72);max-width:50ch;line-height:1.72;margin-bottom:var(--s8)}
+.hero-actions{display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap}
+.hero-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s4);margin-top:var(--s10);padding-top:var(--s8);border-top:1px solid rgba(255,255,255,.12)}
+.kpi-num{font-size:var(--text-xl);font-weight:700;color:#fff}
+.kpi-label{font-size:var(--text-xs);color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.04em;margin-top:2px}
+
+/* Appointment card */
+.appt-card{background:var(--surface);border-radius:var(--r-2xl);padding:var(--s8);box-shadow:var(--shadow-lg);color:var(--text)}
+.appt-card h2{font-size:var(--text-lg);font-weight:700;color:var(--teal-dark);margin-bottom:var(--s1)}
+[data-theme="dark"] .appt-card h2{color:var(--teal)}
+.appt-sub{font-size:var(--text-sm);color:var(--text-muted);margin-bottom:var(--s6)}
+.fg{margin-bottom:var(--s4)}
+.fl{display:block;font-size:var(--text-xs);font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:var(--s2)}
+.fi,.fs{width:100%;padding:var(--s3) var(--s4);border:1.5px solid var(--border);border-radius:var(--r-md);background:var(--bg);color:var(--text);font:inherit;font-size:var(--text-sm);transition:border-color var(--transition),box-shadow var(--transition)}
+.fi:focus,.fs:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(0,168,157,.1)}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3)}
+.appt-card .btn-primary{width:100%;justify-content:center;padding:var(--s3) var(--s6);margin-top:var(--s2)}
+.appt-emerg{display:flex;align-items:center;justify-content:center;gap:var(--s2);margin-top:var(--s4);font-size:var(--text-xs);color:var(--text-muted)}
+.appt-emerg strong{color:var(--emergency);font-weight:700}
+
+/* ======================== QUICK LINKS ======================== */
+.quick-links{background:var(--surface);border-bottom:1px solid var(--divider);box-shadow:var(--shadow-sm)}
+.ql-inner{display:flex;align-items:stretch;max-width:var(--w-wide);margin-inline:auto;overflow-x:auto;scrollbar-width:none}
+.ql-inner::-webkit-scrollbar{display:none}
+.ql-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--s2);padding:var(--s5) var(--s6);border-right:1px solid var(--divider);cursor:pointer;min-width:110px;flex-shrink:0;transition:background var(--transition),color var(--transition)}
+.ql-item:last-child{border-right:none}
+.ql-item:hover{background:var(--teal-light);color:var(--teal-dark)}
+.ql-item:hover .ql-ico{color:var(--teal)}
+.ql-ico{color:var(--text-muted);transition:color var(--transition)}
+.ql-lbl{font-size:var(--text-xs);font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+
+/* ======================== SECTION COMMON ======================== */
+.section{padding-block:clamp(var(--s16),7vw,var(--s24))}
+.sec-eye{display:inline-block;font-size:var(--text-xs);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--orange);margin-bottom:var(--s3)}
+.sec-title{font-size:var(--text-2xl);font-weight:700;color:var(--text);letter-spacing:-.02em}
+.sec-title span{color:var(--teal)}
+.sec-desc{font-size:var(--text-base);color:var(--text-muted);max-width:58ch;margin-top:var(--s4);line-height:1.72}
+.sec-hd{margin-bottom:clamp(var(--s10),4vw,var(--s16))}
+.sec-hd.center{text-align:center}
+.sec-hd.center .sec-desc{margin-inline:auto}
+
+/* ======================== WHY ARK ======================== */
+.why-bg{background:var(--surface)}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--s16);align-items:center}
+.why-items{display:flex;flex-direction:column;gap:var(--s5);margin-top:var(--s8)}
+.wi{display:flex;gap:var(--s4);align-items:flex-start}
+.wi-ico{width:42px;height:42px;border-radius:var(--r-md);background:var(--teal-light);color:var(--teal);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.wi h4{font-size:var(--text-sm);font-weight:700;color:var(--text);margin-bottom:2px}
+.wi p{font-size:var(--text-sm);color:var(--text-muted);line-height:1.6}
+.why-img-wrap{position:relative;border-radius:var(--r-2xl);overflow:hidden;aspect-ratio:4/5}
+.why-img-wrap img{width:100%;height:100%;object-fit:cover}
+.why-floater{position:absolute;bottom:var(--s6);left:var(--s6);background:#fff;border-radius:var(--r-xl);padding:var(--s4) var(--s5);box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:var(--s3)}
+[data-theme="dark"] .why-floater{background:var(--surface)}
+.wf-num{font-size:var(--text-xl);font-weight:700;color:var(--teal-dark);line-height:1}
+[data-theme="dark"] .wf-num{color:var(--teal)}
+.wf-txt{font-size:var(--text-xs);color:var(--text-muted);max-width:9ch;line-height:1.4}
+
+/* ======================== ACCREDITATIONS ======================== */
+.accred-bar{background:var(--surface-2);padding-block:var(--s8);border-block:1px solid var(--divider)}
+.accred-inner{display:flex;align-items:center;justify-content:center;gap:var(--s10);flex-wrap:wrap}
+.accred-pill{display:flex;align-items:center;gap:var(--s3)}
+.accred-mark{background:var(--teal);color:#fff;font-size:var(--text-xs);font-weight:800;padding:var(--s2) var(--s3);border-radius:var(--r-md);letter-spacing:.04em}
+.accred-name{font-size:var(--text-xs);color:var(--text-muted);font-weight:600}
+
+/* ======================== STATS ======================== */
+.stats-strip{background:linear-gradient(135deg,#004d49 0%,var(--teal-dark) 100%);padding-block:clamp(var(--s12),5vw,var(--s20))}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s6);text-align:center}
+.stat-num{font-size:var(--text-2xl);font-weight:700;color:#fff;letter-spacing:-.02em}
+.stat-acc{color:var(--orange)}
+.stat-lbl{font-size:var(--text-xs);color:rgba(255,255,255,.55);text-transform:uppercase;letter-spacing:.07em;margin-top:var(--s2)}
+
+/* ======================== SPECIALTIES ======================== */
+.spec-bg{background:var(--bg)}
+.spec-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(150px,100%),1fr));gap:var(--s4)}
+.spec-card{background:var(--surface);border-radius:var(--r-xl);padding:var(--s6) var(--s4);text-align:center;border:1px solid var(--divider);cursor:pointer;transition:background var(--transition),border-color var(--transition),transform var(--transition),box-shadow var(--transition)}
+.spec-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:var(--teal);background:var(--teal-light)}
+.spec-ico{width:44px;height:44px;margin:0 auto var(--s3);color:var(--teal)}
+.spec-name{font-size:var(--text-xs);font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text)}
+
+/* ======================== DOCTORS ======================== */
+.doc-bg{background:var(--surface)}
+.doc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:var(--s6)}
+.doc-card{background:var(--bg);border-radius:var(--r-xl);overflow:hidden;border:1px solid var(--divider);transition:transform var(--transition),box-shadow var(--transition)}
+.doc-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.doc-photo{aspect-ratio:4/3;background:var(--surface-2);overflow:hidden}
+.doc-photo img{width:100%;height:100%;object-fit:cover;object-position:top}
+.doc-info{padding:var(--s5)}
+.doc-spec{font-size:var(--text-xs);font-weight:700;color:var(--orange);text-transform:uppercase;letter-spacing:.05em;margin-bottom:var(--s1)}
+.doc-name{font-size:var(--text-lg);font-weight:700;color:var(--text);margin-bottom:var(--s2)}
+.doc-exp{font-size:var(--text-xs);color:var(--text-muted);display:flex;align-items:center;gap:var(--s1)}
+.doc-btns{display:flex;gap:var(--s2);margin-top:var(--s4)}
+.doc-btns .btn{flex:1;justify-content:center;font-size:var(--text-xs);padding:var(--s2) var(--s3);border-radius:var(--r-md)}
+.btn-book{background:var(--teal);color:#fff}
+.btn-book:hover{background:var(--teal-hover)}
+.btn-view{background:var(--surface-2);color:var(--text);border:1px solid var(--border)}
+.btn-view:hover{background:var(--surface);border-color:var(--teal);color:var(--teal)}
+
+/* ======================== PACKAGES ======================== */
+.pkg-bg{background:var(--bg)}
+.pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s6)}
+.pkg-card{background:var(--surface);border-radius:var(--r-xl);border:1px solid var(--divider);overflow:hidden;transition:transform var(--transition),box-shadow var(--transition)}
+.pkg-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.pkg-card.top{border-color:var(--teal);box-shadow:0 0 0 2px var(--teal)}
+.pkg-head{padding:var(--s6);background:var(--teal-dark);color:#fff;position:relative}
+.pkg-card.top .pkg-head{background:linear-gradient(135deg,#004d49,var(--teal))}
+.pkg-badge{position:absolute;top:var(--s4);right:var(--s4);background:var(--orange);color:#fff;font-size:var(--text-xs);font-weight:700;padding:2px var(--s3);border-radius:var(--r-full)}
+.pkg-name{font-size:var(--text-lg);font-weight:700;margin-bottom:2px}
+.pkg-hint{font-size:var(--text-xs);opacity:.7}
+.pkg-body{padding:var(--s6)}
+.pkg-count{font-size:var(--text-xs);font-weight:700;color:var(--orange);text-transform:uppercase;letter-spacing:.05em;margin-bottom:var(--s3)}
+.pkg-list{display:flex;flex-direction:column;gap:var(--s2);margin-bottom:var(--s6)}
+.pkg-list li{font-size:var(--text-sm);color:var(--text-muted);display:flex;align-items:center;gap:var(--s2)}
+.pkg-list li::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--teal);flex-shrink:0}
+.pkg-foot{display:flex;align-items:center;justify-content:space-between;gap:var(--s4)}
+.pkg-price{font-size:var(--text-xl);font-weight:700;color:var(--teal-dark)}
+[data-theme="dark"] .pkg-price{color:var(--teal)}
+
+/* ======================== TESTIMONIALS ======================== */
+.testi-bg{background:var(--surface)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s6)}
+.testi-card{background:var(--bg);border-radius:var(--r-xl);padding:var(--s8);border:1px solid var(--divider);position:relative}
+.testi-quote{position:absolute;top:var(--s4);right:var(--s6);font-size:3.5rem;color:var(--teal-light);font-family:Georgia,serif;line-height:1}
+[data-theme="dark"] .testi-quote{color:var(--surface-2)}
+.testi-stars{display:flex;gap:2px;margin-bottom:var(--s4);color:var(--orange)}
+.testi-text{font-size:var(--text-sm);color:var(--text-muted);line-height:1.75;margin-bottom:var(--s6);font-style:italic}
+.testi-auth{display:flex;align-items:center;gap:var(--s3)}
+.auth-ava{width:42px;height:42px;border-radius:var(--r-full);background:var(--teal-light);color:var(--teal-dark);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:var(--text-sm);flex-shrink:0}
+.auth-name{font-size:var(--text-sm);font-weight:700;color:var(--text)}
+.auth-detail{font-size:var(--text-xs);color:var(--text-muted)}
+
+/* ======================== EMERGENCY ======================== */
+.emerg-band{background:linear-gradient(90deg,#b32217 0%,#d93025 100%);padding-block:var(--s6)}
+.emerg-inner{display:flex;align-items:center;justify-content:space-between;gap:var(--s6);flex-wrap:wrap}
+.emerg-left{display:flex;align-items:center;gap:var(--s4)}
+.emerg-icon{width:44px;height:44px;background:rgba(255,255,255,.15);border-radius:var(--r-md);display:flex;align-items:center;justify-content:center;color:#fff;flex-shrink:0}
+.emerg-title{font-size:var(--text-base);font-weight:700;color:#fff}
+.emerg-sub{font-size:var(--text-xs);color:rgba(255,255,255,.78);margin-top:2px}
+.emerg-num{font-size:var(--text-2xl);font-weight:700;color:#fff;letter-spacing:-.02em}
+
+/* ======================== CONTACT ======================== */
+.contact-bg{background:var(--bg)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--s12);align-items:start}
+.contact-card{background:var(--surface);border-radius:var(--r-xl);padding:var(--s8);border:1px solid var(--divider)}
+.ci{display:flex;gap:var(--s4);align-items:flex-start;padding:var(--s4) 0;border-bottom:1px solid var(--divider)}
+.ci:last-child{border-bottom:none}
+.ci-ico{width:40px;height:40px;background:var(--teal-light);color:var(--teal);border-radius:var(--r-md);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ci-lbl{font-size:var(--text-xs);font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-muted);margin-bottom:2px}
+.ci-val{font-size:var(--text-sm);color:var(--text);font-weight:500}
+.ci-val a{color:var(--teal)}
+.ci-val a:hover{text-decoration:underline}
+.map-box{background:var(--surface);border-radius:var(--r-xl);border:1px solid var(--divider);height:360px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:var(--s4);position:relative;overflow:hidden}
+.map-box-text{text-align:center;color:var(--text-muted)}
+.map-box-text p{font-size:var(--text-sm);margin-top:var(--s2);color:var(--text-muted)}
+.map-dir{position:absolute;bottom:var(--s4);left:50%;transform:translateX(-50%);background:var(--teal);color:#fff;padding:var(--s2) var(--s6);border-radius:var(--r-full);font-size:var(--text-xs);font-weight:700;transition:background var(--transition)}
+.map-dir:hover{background:var(--teal-hover)}
+
+/* ======================== ARTICLES PAGE ======================== */
+#page-articles{display:none}
+#page-articles.active{display:block}
+#page-home.hidden{display:none}
+.art-hero{background:linear-gradient(150deg,#004d49,var(--teal-dark));padding:clamp(var(--s16),6vw,var(--s24)) var(--s6);text-align:center}
+.art-hero h1{font-size:var(--text-2xl);font-weight:700;color:#fff;letter-spacing:-.02em;margin-bottom:var(--s3)}
+.art-hero p{font-size:var(--text-base);color:rgba(255,255,255,.72);max-width:50ch;margin-inline:auto}
+.art-filters{display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap;margin-bottom:var(--s10)}
+.art-filter-btn{padding:var(--s2) var(--s5);border-radius:var(--r-full);font-size:var(--text-xs);font-weight:600;border:1.5px solid var(--border);color:var(--text-muted);background:var(--surface);cursor:pointer;transition:all var(--transition)}
+.art-filter-btn:hover,.art-filter-btn.active{background:var(--teal);color:#fff;border-color:var(--teal)}
+.art-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:var(--s6)}
+.art-card{background:var(--surface);border-radius:var(--r-xl);overflow:hidden;border:1px solid var(--divider);cursor:pointer;transition:transform var(--transition),box-shadow var(--transition)}
+.art-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.art-img{aspect-ratio:16/9;background:var(--surface-2);overflow:hidden}
+.art-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.art-card:hover .art-img img{transform:scale(1.04)}
+.art-body{padding:var(--s5) var(--s6)}
+.art-tag{display:inline-block;background:var(--teal-light);color:var(--teal-dark);font-size:var(--text-xs);font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:2px var(--s3);border-radius:var(--r-full);margin-bottom:var(--s3)}
+[data-theme="dark"] .art-tag{color:var(--teal)}
+.art-title{font-size:var(--text-lg);font-weight:700;color:var(--text);margin-bottom:var(--s2);line-height:1.25}
+.art-excerpt{font-size:var(--text-sm);color:var(--text-muted);line-height:1.65;margin-bottom:var(--s4)}
+.art-meta{display:flex;align-items:center;justify-content:space-between;font-size:var(--text-xs);color:var(--text-faint)}
+.art-meta-left{display:flex;align-items:center;gap:var(--s3)}
+.art-author-dot{width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;flex-shrink:0}
+.art-read-btn{color:var(--teal);font-weight:600;font-size:var(--text-xs);display:flex;align-items:center;gap:var(--s1);transition:gap var(--transition)}
+.art-card:hover .art-read-btn{gap:var(--s2)}
+
+/* Featured article */
+.art-featured{display:grid;grid-template-columns:1.2fr 1fr;gap:var(--s8);margin-bottom:var(--s10);background:var(--surface);border-radius:var(--r-xl);overflow:hidden;border:1px solid var(--divider)}
+.art-feat-img{aspect-ratio:4/3;overflow:hidden}
+.art-feat-img img{width:100%;height:100%;object-fit:cover}
+.art-feat-body{padding:var(--s8);display:flex;flex-direction:column;justify-content:center}
+.art-feat-badge{display:inline-block;background:var(--orange);color:#fff;font-size:var(--text-xs);font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:2px var(--s3);border-radius:var(--r-full);margin-bottom:var(--s3)}
+.art-feat-title{font-size:var(--text-xl);font-weight:700;color:var(--text);margin-bottom:var(--s3);line-height:1.2}
+.art-feat-excerpt{font-size:var(--text-sm);color:var(--text-muted);line-height:1.7;margin-bottom:var(--s6)}
+
+/* ======================== FOOTER ======================== */
+.site-footer{background:#071412;color:rgba(255,255,255,.65);padding-top:clamp(var(--s12),6vw,var(--s20))}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:var(--s12);padding-bottom:var(--s16);border-bottom:1px solid rgba(255,255,255,.07)}
+.ft-brand-name{font-size:var(--text-xl);font-weight:700;color:#fff;display:block;margin-bottom:var(--s3)}
+.ft-desc{font-size:var(--text-sm);line-height:1.72;color:rgba(255,255,255,.5);max-width:38ch}
+.ft-socials{display:flex;gap:var(--s3);margin-top:var(--s5)}
+.ft-social{width:36px;height:36px;border-radius:var(--r-md);background:rgba(255,255,255,.07);color:rgba(255,255,255,.65);display:flex;align-items:center;justify-content:center;transition:background var(--transition),color var(--transition)}
+.ft-social:hover{background:var(--teal);color:#fff}
+.ft-col-title{font-size:var(--text-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:#fff;margin-bottom:var(--s5)}
+.ft-links{display:flex;flex-direction:column;gap:var(--s3)}
+.ft-links a{font-size:var(--text-sm);color:rgba(255,255,255,.5);transition:color var(--transition)}
+.ft-links a:hover{color:#fff}
+.footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:var(--s6);padding-block:var(--s5);flex-wrap:wrap}
+.ft-copy{font-size:var(--text-xs);color:rgba(255,255,255,.3)}
+.ft-legal{display:flex;gap:var(--s5)}
+.ft-legal a{font-size:var(--text-xs);color:rgba(255,255,255,.3);transition:color var(--transition)}
+.ft-legal a:hover{color:rgba(255,255,255,.7)}
+
+/* ======================== FLOATING ======================== */
+.float-emerg{position:fixed;bottom:var(--s6);right:var(--s6);z-index:50;background:var(--emergency);color:#fff;padding:var(--s3) var(--s5);border-radius:var(--r-full);display:flex;align-items:center;gap:var(--s2);box-shadow:0 4px 20px rgba(217,48,37,.5);font-size:var(--text-sm);font-weight:700;transition:transform var(--transition),box-shadow var(--transition);animation:fp 3s ease-in-out infinite}
+.float-emerg:hover{transform:scale(1.05);box-shadow:0 8px 32px rgba(217,48,37,.65)}
+@keyframes fp{0%,100%{box-shadow:0 4px 20px rgba(217,48,37,.5)}50%{box-shadow:0 8px 32px rgba(217,48,37,.7)}}
+
+/* ======================== TOAST ======================== */
+#toast{position:fixed;bottom:var(--s8);left:50%;transform:translateX(-50%) translateY(100px);background:var(--teal-dark);color:#fff;padding:var(--s3) var(--s6);border-radius:var(--r-full);font-size:var(--text-sm);font-weight:600;box-shadow:var(--shadow-lg);transition:transform .4s cubic-bezier(0.16,1,0.3,1);z-index:200;pointer-events:none;white-space:nowrap}
+
+/* ======================== RESPONSIVE ======================== */
+@media(max-width:1024px){
+  .pkg-grid{grid-template-columns:repeat(2,1fr)}
+  .testi-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:var(--s8)}
+  .art-featured{grid-template-columns:1fr}
+  .art-feat-img{aspect-ratio:16/9}
+}
+@media(max-width:768px){
+  .main-nav{display:none}
+  .hamburger{display:flex}
+  .header-top{display:none}
+  /* FIX: hero on mobile — text first, card below */
+  .hero-content{grid-template-columns:1fr;gap:var(--s8);padding:var(--s16) var(--s6)}
+  .appt-card{order:2}
+  .hero-text{order:1}
+  .hero-kpis{grid-template-columns:repeat(3,1fr)}
+  .why-grid{grid-template-columns:1fr}
+  .why-img-wrap{display:none}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .pkg-grid{grid-template-columns:1fr}
+  .testi-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:var(--s8)}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .header-ctas .btn-secondary{display:none}
+  .emerg-num{font-size:var(--text-xl)}
+  .float-emerg span{display:none}
+  .float-emerg{padding:var(--s3);width:48px;height:48px;border-radius:50%;justify-content:center}
+}
+@media(max-width:480px){
+  .spec-grid{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-kpis{grid-template-columns:repeat(3,1fr)}
+  .accred-inner{gap:var(--s6)}
+}
+</style>
+</head>
+<body>
+
+<a href="#main" class="sr-only" style="position:fixed;top:0;left:0;z-index:9999;background:var(--teal);color:#fff;padding:var(--s3) var(--s6);transform:translateY(-100%);transition:transform .2s" onfocus="this.style.transform='translateY(0)'" onblur="this.style.transform='translateY(-100%)'">Skip to content</a>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" role="banner">
+  <div class="header-top">
+    <div class="header-top-left">
+      <span class="htop-link"><i data-lucide="clock" style="width:13px;height:13px"></i> OPD: Mon–Sat 8AM–8PM · Sun 9AM–1PM</span>
+      <span class="htop-link"><i data-lucide="map-pin" style="width:13px;height:13px"></i> NH-44, Krishnagiri, Tamil Nadu</span>
+    </div>
+    <div class="header-top-right">
+      <a href="tel:04343222777" class="htop-link"><i data-lucide="phone" style="width:13px;height:13px"></i> 04343 222 777</a>
+      <button class="theme-btn" data-theme-toggle aria-label="Toggle dark mode">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="header-main">
+    <a href="#" class="logo" onclick="showPage('home');return false" aria-label="ARK Hospital home">
+      <!-- SVG logo using brand teal + orange from actual logo -->
+      <svg class="logo-svg" viewBox="0 0 40 40" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <rect width="40" height="40" rx="8" fill="white"/>
+        <!-- Heart shape in teal -->
+        <path d="M20 31 C20 31 8 22 8 15 C8 11.1 11.1 8 14.9 8 C17.2 8 19.2 9.2 20 11 C20.8 9.2 22.8 8 25.1 8 C28.9 8 32 11.1 32 15 C32 22 20 31 20 31Z" fill="#00a89d"/>
+        <!-- Flame/leaf in orange -->
+        <path d="M20 11 C20 11 16 16 18 20 C19 22 20 22.5 20 22.5 C20 22.5 24 18 22 14 C21.2 12.2 20 11 20 11Z" fill="#f5a623"/>
+      </svg>
+      <div class="logo-text-wrap">
+        <span class="logo-name">ARK Hospital</span>
+        <span class="logo-sub">Krishnagiri · Est. 1984</span>
+      </div>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#specialties" class="nav-link">Specialties</a>
+      <a href="#doctors" class="nav-link">Doctors</a>
+      <a href="#packages" class="nav-link">Health Packages</a>
+      <a href="#" class="nav-link" onclick="showPage('articles');return false">Articles</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="header-ctas">
+      <button class="btn btn-secondary" style="color:#fff;border-color:rgba(255,255,255,.45)" onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">Book Appointment</button>
+      <a href="tel:108" class="btn btn-emergency">
+        <i data-lucide="siren" style="width:15px;height:15px"></i> Emergency
+      </a>
+      <button class="hamburger" aria-label="Open menu" onclick="toggleMenu()">
+        <i data-lucide="menu" style="width:22px;height:22px"></i>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+    <a href="#about" class="nav-link" onclick="toggleMenu()">About</a>
+    <a href="#specialties" class="nav-link" onclick="toggleMenu()">Specialties</a>
+    <a href="#doctors" class="nav-link" onclick="toggleMenu()">Doctors</a>
+    <a href="#packages" class="nav-link" onclick="toggleMenu()">Health Packages</a>
+    <a href="#" class="nav-link" onclick="showPage('articles');toggleMenu();return false">Articles</a>
+    <a href="#contact" class="nav-link" onclick="toggleMenu()">Contact</a>
+    <div class="mob-ctas">
+      <a href="tel:04343222777" class="btn btn-secondary" style="color:#fff;border-color:rgba(255,255,255,.4);justify-content:center">📞 04343 222 777</a>
+      <a href="tel:108" class="btn btn-emergency" style="justify-content:center">Emergency 108</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ===================== HOME PAGE ===================== -->
+<div id="page-home">
+
+<!-- HERO -->
+<section class="hero" aria-label="Welcome">
+  <div class="hero-bg-img" aria-hidden="true"></div>
+  <div class="hero-overlay" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <!-- Text LEFT -->
+    <div class="hero-text">
+      <div class="hero-badge">
+        <span class="hero-dot"></span>
+        Serving Krishnagiri for 40+ Years
+      </div>
+      <h1 class="hero-title">
+        Advanced Care,<br><span>Closer to Home</span>
+      </h1>
+      <p class="hero-desc">ARK Hospital is Krishnagiri's trusted tertiary healthcare centre — delivering compassionate, specialist-led medical care every day since 1984.</p>
+      <div class="hero-actions">
+        <button class="btn btn-orange" onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">
+          <i data-lucide="calendar-check" style="width:17px;height:17px"></i> Book Appointment
+        </button>
+        <a href="#specialties" class="btn" style="background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.3)">
+          Our Specialties <i data-lucide="arrow-right" style="width:15px;height:15px"></i>
+        </a>
+      </div>
+      <div class="hero-kpis">
+        <div><div class="kpi-num">40<span style="color:var(--orange)">+</span></div><div class="kpi-label">Years of Care</div></div>
+        <div><div class="kpi-num">25<span style="color:var(--orange)">+</span></div><div class="kpi-label">Specialists</div></div>
+        <div><div class="kpi-num">50K<span style="color:var(--orange)">+</span></div><div class="kpi-label">Patients Treated</div></div>
+      </div>
+    </div>
+
+    <!-- Appointment Card RIGHT -->
+    <div class="appt-card" id="appointment">
+      <h2>Book an Appointment</h2>
+      <p class="appt-sub">Same-day slots available · Specialist consultation</p>
+      <form onsubmit="handleAppt(event)" novalidate>
+        <div class="fg">
+          <label class="fl" for="pname">Full Name</label>
+          <input class="fi" id="pname" type="text" placeholder="Your full name" required>
+        </div>
+        <div class="frow">
+          <div class="fg">
+            <label class="fl" for="pphone">Mobile</label>
+            <input class="fi" id="pphone" type="tel" placeholder="+91 XXXXX" required>
+          </div>
+          <div class="fg">
+            <label class="fl" for="pdept">Department</label>
+            <select class="fs" id="pdept" required>
+              <option value="">Select…</option>
+              <option>General Medicine</option>
+              <option>Cardiology</option>
+              <option>Orthopaedics</option>
+              <option>Neurology</option>
+              <option>Gynaecology</option>
+              <option>Paediatrics</option>
+              <option>Surgery</option>
+              <option>Dermatology</option>
+              <option>ENT</option>
+              <option>Ophthalmology</option>
+            </select>
+          </div>
+        </div>
+        <div class="fg">
+          <label class="fl" for="pdate">Preferred Date</label>
+          <input class="fi" id="pdate" type="date" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:var(--s3) var(--s6)">
+          <i data-lucide="calendar-check" style="width:17px;height:17px"></i> Confirm Appointment
+        </button>
+      </form>
+      <div class="appt-emerg">
+        <i data-lucide="phone-call" style="width:12px;height:12px"></i>
+        Emergencies: <strong>&nbsp;04343 222 777&nbsp;</strong> or <strong>108</strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK LINKS -->
+<nav class="quick-links" aria-label="Quick access">
+  <div class="ql-inner">
+    <button class="ql-item" onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">
+      <i data-lucide="calendar-plus" class="ql-ico" style="width:22px;height:22px"></i>
+      <span class="ql-lbl">Appointment</span>
+    </button>
+    <button class="ql-item">
+      <i data-lucide="user-search" class="ql-ico" style="width:22px;height:22px"></i>
+      <span class="ql-lbl">Find Doctor</span>
+    </button>
+    <button class="ql-item">
+      <i data-lucide="ambulance" class="ql-ico" style="width:22px;height:22px"></i>
+      <span class="ql-lbl">Emergency</span>
+    </button>
+    <button class="ql-item">
+      <i data-lucide="flask-conical" class="ql-ico" style="width:22px;height:22px"></i>
+      <span class="ql-lbl">Lab Results</span>
+    </button>
+    <button class="ql-item">
+      <i data-lucide="heart-pulse" class="ql-ico" style="width:22px;height:22px"></i>
+      <span class="ql-lbl">Health Check</span>
+    </button>
+    <button class="ql-item" onclick="showPage('articles')">
+      <i data-lucide="newspaper" class="ql-ico" style="width:22px;height:22px"></i>
+      <span class="ql-lbl">Articles</span>
+    </button>
+  </div>
+</nav>
+
+<!-- WHY ARK -->
+<section class="section why-bg" id="about">
+  <div class="wrap">
+    <div class="why-grid">
+      <div>
+        <div class="sec-hd">
+          <span class="sec-eye">Why Choose ARK</span>
+          <h2 class="sec-title">A Hospital Built on <span>Trust</span></h2>
+          <p class="sec-desc">For four decades, ARK Hospital has been Krishnagiri's backbone of healthcare — combining specialist expertise with the warmth of neighbourhood care.</p>
+        </div>
+        <div class="why-items">
+          <div class="wi reveal">
+            <div class="wi-ico"><i data-lucide="stethoscope" style="width:20px;height:20px"></i></div>
+            <div><h4>Experienced Specialists</h4><p>25+ doctors with decades of combined clinical expertise across all major disciplines.</p></div>
+          </div>
+          <div class="wi reveal">
+            <div class="wi-ico"><i data-lucide="microscope" style="width:20px;height:20px"></i></div>
+            <div><h4>Advanced Diagnostics</h4><p>State-of-the-art lab, digital radiology, CT, ultrasound and ECG facilities on-site.</p></div>
+          </div>
+          <div class="wi reveal">
+            <div class="wi-ico"><i data-lucide="heart" style="width:20px;height:20px"></i></div>
+            <div><h4>Compassionate Patient Care</h4><p>Our care team walks alongside patients and their families every step of the way.</p></div>
+          </div>
+          <div class="wi reveal">
+            <div class="wi-ico"><i data-lucide="shield-check" style="width:20px;height:20px"></i></div>
+            <div><h4>24/7 Emergency Services</h4><p>Round-the-clock emergency and trauma care with a dedicated ambulance service.</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="why-img-wrap reveal">
+        <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=600&q=80" alt="ARK Hospital care team" width="600" height="750" loading="lazy">
+        <div class="why-floater">
+          <div class="wf-num">40</div>
+          <div class="wf-txt">Years of Trusted Care</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACCREDITATIONS -->
+<div class="accred-bar">
+  <div class="wrap">
+    <div class="accred-inner">
+      <div class="accred-pill"><div class="accred-mark">NABH</div><div class="accred-name">Accredited Hospital</div></div>
+      <div class="accred-pill"><div class="accred-mark" style="background:var(--orange)">ISO</div><div class="accred-name">ISO 9001:2015</div></div>
+      <div class="accred-pill"><div class="accred-mark" style="background:#2a7a2a">CGHS</div><div class="accred-name">CGHS Empanelled</div></div>
+      <div class="accred-pill"><div class="accred-mark" style="background:#555">ESIC</div><div class="accred-name">ESIC Empanelled</div></div>
+      <div class="accred-pill"><div class="accred-mark" style="background:#7b3fa0">CMCHIS</div><div class="accred-name">TN Govt. Scheme</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="reveal"><div class="stat-num">40<span class="stat-acc">+</span></div><div class="stat-lbl">Years of Service</div></div>
+      <div class="reveal"><div class="stat-num">25<span class="stat-acc">+</span></div><div class="stat-lbl">Specialist Doctors</div></div>
+      <div class="reveal"><div class="stat-num">50K<span class="stat-acc">+</span></div><div class="stat-lbl">Patients Treated</div></div>
+      <div class="reveal"><div class="stat-num">24<span class="stat-acc">/7</span></div><div class="stat-lbl">Emergency Care</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- SPECIALTIES -->
+<section class="section spec-bg" id="specialties">
+  <div class="wrap">
+    <div class="sec-hd center">
+      <span class="sec-eye">Our Expertise</span>
+      <h2 class="sec-title">Medical <span>Specialties</span></h2>
+      <p class="sec-desc">Comprehensive care across all major disciplines — preventive, curative, and rehabilitative.</p>
+    </div>
+    <div class="spec-grid">
+      <div class="spec-card reveal"><div class="spec-ico"><i data-lucide="heart-pulse" style="width:30px;height:30px"></i></div><div class="spec-name">Cardiology</div></div>
+      <div class="spec-card reveal"><div class="spec-ico"><i data-lucide="brain" style="width:30px;height:30px"></i></div><div class="spec-name">Neurology</div></div>
+      <div class="spec-card reveal"><div class="spec-ico"><i data-lucide="bone" style="width:30px;height:30px"></i></div><div class="spec-name">Orthopaedics</div></div>
+      <div class="spec-card reveal"><div class="spec-ico"><i data-lucide="baby" style="width:30px;height:30px"></i></div><div class="spec-name">Paediatrics</div></div>
+      <div class="spec-card reveal"><div class="spec-ico"><i data-lucide="circle-user" style="width:30px;height:30px"></i></div><div class="spec-name">Gynaecology</div></div>
+      <div class="spec-card reveal"><div class="spec-ico"><i data-lucide="activity" style="width:30px;height:30px"></i></div><div class="spec-name">Gen. Medicine</div></div>
+      <div class="spec-card reveal"><div class="spec-ico"><i data-lucide="scissors" style="width:30px;height:30px"></i></div><div class="spec-name">Gen. Surgery</div></div>
+      <div class="spec-card reveal"><div class="spec-ico"><i data-lucide="eye" style="width:30px;height:30px"></i></div><div class="spec-name">Ophthalmology</div></div>
+      <div class="spec-card reveal"><div class="spec-ico"><i data-lucide="ear" style="width:30px;height:30px"></i></div><div class="spec-name">ENT</div></div>
+      <div class="spec-card reveal"><div class="spec-ico"><i data-lucide="droplets" style="width:30px;height:30px"></i></div><div class="spec-name">Diabetology</div></div>
+      <div class="spec-card reveal"><div class="spec-ico"><i data-lucide="shield" style="width:30px;height:30px"></i></div><div class="spec-name">Dermatology</div></div>
+      <div class="spec-card reveal"><div class="spec-ico"><i data-lucide="syringe" style="width:30px;height:30px"></i></div><div class="spec-name">Critical Care</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section class="section doc-bg" id="doctors">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="sec-eye">Our Team</span>
+      <h2 class="sec-title">Expert <span>Physicians</span></h2>
+      <p class="sec-desc">Our panel of experienced specialists is committed to delivering world-class care right here in Krishnagiri.</p>
+    </div>
+    <div class="doc-grid">
+      <article class="doc-card reveal">
+        <div class="doc-photo"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=440&q=80" alt="Dr. Ramesh Kumar, Cardiologist" width="440" height="330" loading="lazy"></div>
+        <div class="doc-info">
+          <div class="doc-spec">Cardiology</div>
+          <h3 class="doc-name">Dr. Ramesh Kumar</h3>
+          <p class="doc-exp"><i data-lucide="award" style="width:12px;height:12px"></i> 18 years experience</p>
+          <div class="doc-btns">
+            <button class="btn btn-book" onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">Book</button>
+            <button class="btn btn-view">Profile</button>
+          </div>
+        </div>
+      </article>
+      <article class="doc-card reveal">
+        <div class="doc-photo"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=440&q=80" alt="Dr. Priya Natarajan, Gynaecologist" width="440" height="330" loading="lazy"></div>
+        <div class="doc-info">
+          <div class="doc-spec">Gynaecology & Obstetrics</div>
+          <h3 class="doc-name">Dr. Priya Natarajan</h3>
+          <p class="doc-exp"><i data-lucide="award" style="width:12px;height:12px"></i> 14 years experience</p>
+          <div class="doc-btns">
+            <button class="btn btn-book" onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">Book</button>
+            <button class="btn btn-view">Profile</button>
+          </div>
+        </div>
+      </article>
+      <article class="doc-card reveal">
+        <div class="doc-photo"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=440&q=80" alt="Dr. Suresh Anand, Orthopaedic Surgeon" width="440" height="330" loading="lazy"></div>
+        <div class="doc-info">
+          <div class="doc-spec">Orthopaedics</div>
+          <h3 class="doc-name">Dr. Suresh Anand</h3>
+          <p class="doc-exp"><i data-lucide="award" style="width:12px;height:12px"></i> 21 years experience</p>
+          <div class="doc-btns">
+            <button class="btn btn-book" onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">Book</button>
+            <button class="btn btn-view">Profile</button>
+          </div>
+        </div>
+      </article>
+      <article class="doc-card reveal">
+        <div class="doc-photo"><img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=440&q=80" alt="Dr. Kavitha Sundaram, Paediatrician" width="440" height="330" loading="lazy"></div>
+        <div class="doc-info">
+          <div class="doc-spec">Paediatrics</div>
+          <h3 class="doc-name">Dr. Kavitha Sundaram</h3>
+          <p class="doc-exp"><i data-lucide="award" style="width:12px;height:12px"></i> 12 years experience</p>
+          <div class="doc-btns">
+            <button class="btn btn-book" onclick="document.getElementById('appointment').scrollIntoView({behavior:'smooth'})">Book</button>
+            <button class="btn btn-view">Profile</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div style="text-align:center;margin-top:var(--s10)">
+      <button class="btn btn-ghost" style="padding:var(--s3) var(--s8)">View All Doctors <i data-lucide="arrow-right" style="width:15px;height:15px"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- HEALTH PACKAGES -->
+<section class="section pkg-bg" id="packages">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="sec-eye">Preventive Healthcare</span>
+      <h2 class="sec-title">Health Check <span>Packages</span></h2>
+      <p class="sec-desc">Affordable, comprehensive screenings designed for every stage of life.</p>
+    </div>
+    <div class="pkg-grid">
+      <div class="pkg-card reveal">
+        <div class="pkg-head"><div class="pkg-name">Essential Check</div><div class="pkg-hint">Basic annual screening</div></div>
+        <div class="pkg-body">
+          <div class="pkg-count">30 Tests Included</div>
+          <ul class="pkg-list">
+            <li>Complete Blood Count (CBC)</li>
+            <li>Blood Sugar (Fasting & PP)</li>
+            <li>Kidney Function Test</li>
+            <li>Chest X-Ray + ECG</li>
+            <li>Doctor Consultation</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="pkg-price">₹ 999</div>
+            <button class="btn btn-primary" style="font-size:var(--text-xs)">Book Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="pkg-card top reveal">
+        <div class="pkg-head"><span class="pkg-badge">Most Popular</span><div class="pkg-name">Comprehensive Check</div><div class="pkg-hint">Full body evaluation</div></div>
+        <div class="pkg-body">
+          <div class="pkg-count">65 Tests Included</div>
+          <ul class="pkg-list">
+            <li>All Essential tests</li>
+            <li>Liver Function Test</li>
+            <li>Thyroid Profile (T3, T4, TSH)</li>
+            <li>Lipid Profile</li>
+            <li>Ultrasound Abdomen</li>
+            <li>Vitamin D & B12</li>
+            <li>Specialist Consultation</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="pkg-price">₹ 2,499</div>
+            <button class="btn btn-primary" style="font-size:var(--text-xs)">Book Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="pkg-card reveal">
+        <div class="pkg-head"><div class="pkg-name">Senior Wellness</div><div class="pkg-hint">For 50+ years</div></div>
+        <div class="pkg-body">
+          <div class="pkg-count">80 Tests Included</div>
+          <ul class="pkg-list">
+            <li>All Comprehensive tests</li>
+            <li>Bone Density Scan (DEXA)</li>
+            <li>Cardiac Risk Profile</li>
+            <li>Cancer Markers Panel</li>
+            <li>Eye & Dental Checkup</li>
+            <li>Geriatric Consultation</li>
+          </ul>
+          <div class="pkg-foot">
+            <div class="pkg-price">₹ 3,999</div>
+            <button class="btn btn-primary" style="font-size:var(--text-xs)">Book Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testi-bg">
+  <div class="wrap">
+    <div class="sec-hd center">
+      <span class="sec-eye">Patient Stories</span>
+      <h2 class="sec-title">What Our <span>Patients Say</span></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-quote" aria-hidden="true">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"The doctors and nursing staff at ARK Hospital are exceptional. My mother recovered from a severe cardiac episode under their care and the entire team treated her like family."</p>
+        <div class="testi-auth"><div class="auth-ava">RK</div><div><div class="auth-name">Rajesh Krishnamurthy</div><div class="auth-detail">Krishnagiri · Cardiology</div></div></div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-quote" aria-hidden="true">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"I delivered my baby here and the gynaecology team was absolutely wonderful — professional, supportive and caring throughout. Best hospital in Krishnagiri!"</p>
+        <div class="testi-auth"><div class="auth-ava">MS</div><div><div class="auth-name">Meena Selvam</div><div class="auth-detail">Krishnagiri · Maternity</div></div></div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-quote" aria-hidden="true">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Excellent facilities and experienced doctors. The orthopaedic team handled my knee replacement surgery with great skill. I am fully recovered and walking without pain."</p>
+        <div class="testi-auth"><div class="auth-ava">SM</div><div><div class="auth-name">Subbaiah Murugesan</div><div class="auth-detail">Hosur · Orthopaedics</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EMERGENCY BAND -->
+<div class="emerg-band">
+  <div class="wrap">
+    <div class="emerg-inner">
+      <div class="emerg-left">
+        <div class="emerg-icon"><i data-lucide="siren" style="width:22px;height:22px"></i></div>
+        <div>
+          <div class="emerg-title">24/7 Emergency Services — Always Ready</div>
+          <div class="emerg-sub">Ambulance · Trauma Care · ICU · Emergency Surgery</div>
+        </div>
+      </div>
+      <div class="emerg-num">04343 222 777</div>
+      <a href="tel:04343222777" class="btn" style="background:#fff;color:#d93025;font-weight:700">
+        <i data-lucide="phone" style="width:15px;height:15px"></i> Call Now
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section class="section contact-bg" id="contact">
+  <div class="wrap">
+    <div class="sec-hd">
+      <span class="sec-eye">Visit Us</span>
+      <h2 class="sec-title">Find Us in <span>Krishnagiri</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="ci"><div class="ci-ico"><i data-lucide="map-pin" style="width:19px;height:19px"></i></div><div><div class="ci-lbl">Address</div><div class="ci-val">ARK Hospital, NH-44 Road,<br>Krishnagiri – 635001, Tamil Nadu</div></div></div>
+        <div class="ci"><div class="ci-ico"><i data-lucide="phone" style="width:19px;height:19px"></i></div><div><div class="ci-lbl">Phone</div><div class="ci-val"><a href="tel:04343222777">04343 – 222 777</a> &nbsp;·&nbsp; <a href="tel:+919843222777">+91 98432 22777</a></div></div></div>
+        <div class="ci"><div class="ci-ico"><i data-lucide="clock" style="width:19px;height:19px"></i></div><div><div class="ci-lbl">OPD Hours</div><div class="ci-val">Mon–Sat: 8:00 AM – 8:00 PM<br>Sunday: 9:00 AM – 1:00 PM</div></div></div>
+        <div class="ci"><div class="ci-ico" style="background:rgba(217,48,37,.1);color:var(--emergency)"><i data-lucide="ambulance" style="width:19px;height:19px"></i></div><div><div class="ci-lbl">Emergency</div><div class="ci-val" style="color:var(--emergency);font-weight:700">Available 24/7 — Dial 108</div></div></div>
+        <div class="ci"><div class="ci-ico"><i data-lucide="mail" style="width:19px;height:19px"></i></div><div><div class="ci-lbl">Email</div><div class="ci-val"><a href="mailto:info@arkhospital.in">info@arkhospital.in</a></div></div></div>
+      </div>
+      <div class="map-box">
+        <div class="map-box-text">
+          <i data-lucide="map" style="width:48px;height:48px;margin:0 auto var(--s3);color:var(--teal)"></i>
+          <p><strong>ARK Hospital</strong><br>NH-44, Krishnagiri, Tamil Nadu</p>
+        </div>
+        <a href="https://maps.google.com/?q=ARK+Hospital+Krishnagiri+Tamil+Nadu" target="_blank" rel="noopener noreferrer" class="map-dir">
+          <i data-lucide="navigation" style="width:13px;height:13px;display:inline;vertical-align:middle"></i> Get Directions
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div><!-- end #page-home -->
+
+<!-- ===================== ARTICLES PAGE ===================== -->
+<div id="page-articles">
+  <div class="art-hero">
+    <div class="wrap--mid">
+      <h1>Health Articles &amp; Insights</h1>
+      <p>Expert health information from the ARK Hospital medical team — published every week.</p>
+    </div>
+  </div>
+
+  <section class="section" style="background:var(--bg)">
+    <div class="wrap">
+
+      <!-- Filters -->
+      <div class="art-filters">
+        <button class="art-filter-btn active" onclick="filterArticles(this,'all')">All Articles</button>
+        <button class="art-filter-btn" onclick="filterArticles(this,'cardiology')">Cardiology</button>
+        <button class="art-filter-btn" onclick="filterArticles(this,'diabetes')">Diabetes</button>
+        <button class="art-filter-btn" onclick="filterArticles(this,'womens-health')">Women's Health</button>
+        <button class="art-filter-btn" onclick="filterArticles(this,'nutrition')">Nutrition</button>
+        <button class="art-filter-btn" onclick="filterArticles(this,'ortho')">Bone &amp; Joint</button>
+        <button class="art-filter-btn" onclick="filterArticles(this,'paediatrics')">Paediatrics</button>
+      </div>
+
+      <!-- Featured -->
+      <div class="art-featured art-card reveal" data-cat="cardiology">
+        <div class="art-feat-img">
+          <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?w=700&q=75" alt="Heart health" width="700" height="525" loading="lazy">
+        </div>
+        <div class="art-feat-body">
+          <span class="art-feat-badge">Featured · Cardiology</span>
+          <h2 class="art-feat-title">Warning Signs of a Heart Attack You Should Never Ignore</h2>
+          <p class="art-feat-excerpt">Chest pain is the classic symptom — but heart attacks can present in many surprising ways. ARK cardiologist Dr. Ramesh Kumar explains the 7 warning signs every adult should know, including symptoms that are more common in women.</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:var(--s4)">
+            <div style="font-size:var(--text-xs);color:var(--text-faint)">Dr. Ramesh Kumar · Mar 28, 2026 · 5 min read</div>
+            <button class="art-read-btn">Read Article <i data-lucide="arrow-right" style="width:13px;height:13px"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Article Grid -->
+      <div class="art-grid" id="art-grid">
+
+        <div class="art-card reveal" data-cat="diabetes">
+          <div class="art-img"><img src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?w=600&q=75" alt="Diabetes management" width="600" height="338" loading="lazy"></div>
+          <div class="art-body">
+            <span class="art-tag">Diabetes</span>
+            <h3 class="art-title">Managing Type 2 Diabetes Without Medication: What Works?</h3>
+            <p class="art-excerpt">Lifestyle changes can dramatically improve blood sugar levels. Our diabetologist outlines evidence-based strategies — diet, exercise and stress management — that can reduce HbA1c without pills.</p>
+            <div class="art-meta">
+              <div class="art-meta-left"><div class="art-author-dot">KS</div><div><div style="font-weight:600;color:var(--text)">Dr. K. Sundaram</div><div>Apr 01, 2026 · 4 min</div></div></div>
+              <span class="art-read-btn">Read <i data-lucide="arrow-right" style="width:12px;height:12px"></i></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="art-card reveal" data-cat="womens-health">
+          <div class="art-img"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=75" alt="Women's health" width="600" height="338" loading="lazy"></div>
+          <div class="art-body">
+            <span class="art-tag">Women's Health</span>
+            <h3 class="art-title">PCOS in Your 20s: Early Signs and What to Do Next</h3>
+            <p class="art-excerpt">Polycystic Ovary Syndrome affects 1 in 5 women — often going undiagnosed for years. Dr. Priya Natarajan explains the early signs and the most effective treatment approaches available today.</p>
+            <div class="art-meta">
+              <div class="art-meta-left"><div class="art-author-dot">PN</div><div><div style="font-weight:600;color:var(--text)">Dr. Priya Natarajan</div><div>Mar 22, 2026 · 5 min</div></div></div>
+              <span class="art-read-btn">Read <i data-lucide="arrow-right" style="width:12px;height:12px"></i></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="art-card reveal" data-cat="ortho">
+          <div class="art-img"><img src="https://images.unsplash.com/photo-1597764690523-15bea4c581c9?w=600&q=75" alt="Joint pain" width="600" height="338" loading="lazy"></div>
+          <div class="art-body">
+            <span class="art-tag">Bone &amp; Joint</span>
+            <h3 class="art-title">Knee Pain at 40: Is It Arthritis or Something Else?</h3>
+            <p class="art-excerpt">Not all knee pain is arthritis. Dr. Suresh Anand breaks down the most common causes of knee pain in adults aged 35–55 and explains when you need an X-ray — and when you don't.</p>
+            <div class="art-meta">
+              <div class="art-meta-left"><div class="art-author-dot">SA</div><div><div style="font-weight:600;color:var(--text)">Dr. Suresh Anand</div><div>Mar 15, 2026 · 4 min</div></div></div>
+              <span class="art-read-btn">Read <i data-lucide="arrow-right" style="width:12px;height:12px"></i></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="art-card reveal" data-cat="nutrition">
+          <div class="art-img"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=75" alt="Healthy food" width="600" height="338" loading="lazy"></div>
+          <div class="art-body">
+            <span class="art-tag">Nutrition</span>
+            <h3 class="art-title">The South Indian Diet: Health Benefits You Didn't Know About</h3>
+            <p class="art-excerpt">Idli, sambar, rasam — our traditional foods are nutritional powerhouses. Our dietitian explores the science behind South Indian cuisine and how small modifications can make it even healthier.</p>
+            <div class="art-meta">
+              <div class="art-meta-left"><div class="art-author-dot">AR</div><div><div style="font-weight:600;color:var(--text)">Dr. A. Ramamurthy</div><div>Mar 08, 2026 · 3 min</div></div></div>
+              <span class="art-read-btn">Read <i data-lucide="arrow-right" style="width:12px;height:12px"></i></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="art-card reveal" data-cat="paediatrics">
+          <div class="art-img"><img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=600&q=75" alt="Child health" width="600" height="338" loading="lazy"></div>
+          <div class="art-body">
+            <span class="art-tag">Paediatrics</span>
+            <h3 class="art-title">Your Child's Vaccination Schedule: A Complete Guide for Parents</h3>
+            <p class="art-excerpt">From birth to 16 years — Dr. Kavitha Sundaram lays out the full Indian immunisation schedule, explains what each vaccine protects against, and answers the most common parent concerns.</p>
+            <div class="art-meta">
+              <div class="art-meta-left"><div class="art-author-dot">KS</div><div><div style="font-weight:600;color:var(--text)">Dr. Kavitha Sundaram</div><div>Feb 28, 2026 · 6 min</div></div></div>
+              <span class="art-read-btn">Read <i data-lucide="arrow-right" style="width:12px;height:12px"></i></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="art-card reveal" data-cat="cardiology">
+          <div class="art-img"><img src="https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?w=600&q=75" alt="Blood pressure" width="600" height="338" loading="lazy"></div>
+          <div class="art-body">
+            <span class="art-tag">Cardiology</span>
+            <h3 class="art-title">High Blood Pressure: The Silent Killer You Can Easily Control</h3>
+            <p class="art-excerpt">Hypertension affects 1 in 3 Indian adults — yet most don't know they have it. Learn the lifestyle changes and treatment options that can bring your numbers down fast and keep them there.</p>
+            <div class="art-meta">
+              <div class="art-meta-left"><div class="art-author-dot">RK</div><div><div style="font-weight:600;color:var(--text)">Dr. Ramesh Kumar</div><div>Feb 14, 2026 · 5 min</div></div></div>
+              <span class="art-read-btn">Read <i data-lucide="arrow-right" style="width:12px;height:12px"></i></span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end art-grid -->
+
+      <div style="text-align:center;margin-top:var(--s10)">
+        <button class="btn btn-ghost" style="padding:var(--s3) var(--s8)">Load More Articles <i data-lucide="arrow-down" style="width:15px;height:15px"></i></button>
+      </div>
+    </div>
+  </section>
+</div><!-- end #page-articles -->
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="ft-brand-name">ARK Hospital</span>
+        <p class="ft-desc">Serving the people of Krishnagiri and surrounding regions with compassionate, specialist-led tertiary healthcare for over 40 years.</p>
+        <div class="ft-socials">
+          <a href="https://www.instagram.com/arkhospital_krishnagiri_/" target="_blank" rel="noopener noreferrer" class="ft-social" aria-label="Instagram"><i data-lucide="instagram" style="width:17px;height:17px"></i></a>
+          <a href="#" class="ft-social" aria-label="Facebook"><i data-lucide="facebook" style="width:17px;height:17px"></i></a>
+          <a href="#" class="ft-social" aria-label="YouTube"><i data-lucide="youtube" style="width:17px;height:17px"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="ft-col-title">Specialties</div>
+        <div class="ft-links">
+          <a href="#">Cardiology</a><a href="#">Neurology</a><a href="#">Orthopaedics</a>
+          <a href="#">Gynaecology</a><a href="#">Paediatrics</a><a href="#">General Surgery</a>
+        </div>
+      </div>
+      <div>
+        <div class="ft-col-title">Patients</div>
+        <div class="ft-links">
+          <a href="#">Book Appointment</a><a href="#">Health Packages</a>
+          <a href="#">Lab Results</a><a href="#">Patient Portal</a>
+          <a href="#">Insurance / TPA</a>
+          <a href="#" onclick="showPage('articles');return false">Health Articles</a>
+        </div>
+      </div>
+      <div>
+        <div class="ft-col-title">Hospital</div>
+        <div class="ft-links">
+          <a href="#">About ARK</a><a href="#">Our Doctors</a>
+          <a href="#">Careers</a><a href="#">News &amp; Events</a>
+          <a href="#">Contact Us</a>
+          <a href="#" style="color:rgba(255,255,255,.5)">Emergency: 04343 222 777</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="ft-copy">© 2026 ARK Hospital, Krishnagiri. All rights reserved.</div>
+      <div class="ft-legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Disclaimer</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Emergency -->
+<a href="tel:04343222777" class="float-emerg" aria-label="Emergency call">
+  <i data-lucide="phone-call" style="width:17px;height:17px"></i>
+  <span>Emergency</span>
+</a>
+
+<!-- Toast -->
+<div id="toast" role="alert" aria-live="polite">✓ Appointment received! We'll call you shortly.</div>
+
+<script>
+lucide.createIcons();
+
+// Dark mode
+(function(){
+  const t=document.querySelector('[data-theme-toggle]'),r=document.documentElement;
+  let d=matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';
+  r.setAttribute('data-theme',d);
+  if(t)t.addEventListener('click',()=>{
+    d=d==='dark'?'light':'dark';
+    r.setAttribute('data-theme',d);
+    t.innerHTML=d==='dark'
+      ?'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+      :'<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+    lucide.createIcons();
+  });
+})();
+
+function toggleMenu(){document.getElementById('mobile-nav').classList.toggle('open')}
+
+function handleAppt(e){
+  e.preventDefault();
+  const toast=document.getElementById('toast');
+  toast.style.transform='translateX(-50%) translateY(0)';
+  setTimeout(()=>{toast.style.transform='translateX(-50%) translateY(100px)'},3500);
+  e.target.reset();
+}
+
+// Page routing
+function showPage(p){
+  document.getElementById('page-home').style.display = p==='home'?'block':'none';
+  document.getElementById('page-articles').style.display = p==='articles'?'block':'none';
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// Article filter
+function filterArticles(btn, cat){
+  document.querySelectorAll('.art-filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('#art-grid .art-card, .art-featured').forEach(card=>{
+    const show = cat==='all' || card.dataset.cat===cat;
+    card.style.display = show ? '' : 'none';
+  });
+}
+
+// Sticky header shadow
+window.addEventListener('scroll',()=>{
+  document.querySelector('.site-header').style.boxShadow=
+    window.scrollY>8?'0 2px 24px rgba(0,0,0,.25)':'none';
+},{passive:true});
+
+// Date min
+const dp=document.getElementById('pdate');
+if(dp){const t=new Date().toISOString().split('T')[0];dp.min=t;dp.value=t}
+</script>
+</body>
+</html>
